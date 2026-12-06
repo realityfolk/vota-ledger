@@ -26,5 +26,12 @@
   "entry_hash": "a3ac5cc6eb9d879382c82ae3aad034d49cc0b15f09f2fe07decd54e29f117f2a",
   "status": "final",
   "block": 978074
+ },
+ {
+  "seq": 22,
+  "day": "2026-12-06",
+  "entry_hash": "9a1064e40b36bec5b4bac9018cc5c2e0e04f28c0f5bb98d578b03b95751e2f07",
+  "status": "pending",
+  "block": null
  }
 ]

@@ -1,0 +1,4 @@
+vota-ledger-checkpoint-v1
+seq: 22
+day: 2026-12-06
+entry_hash: 9a1064e40b36bec5b4bac9018cc5c2e0e04f28c0f5bb98d578b03b95751e2f07
