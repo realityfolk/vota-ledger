@@ -45,7 +45,7 @@
   "seq": 36,
   "day": "2026-12-20",
   "entry_hash": "12280fc9dae510f3ac2ffa155819645744e1d5a125bc34f98e988b83de5eccd1",
-  "status": "pending",
-  "block": null
+  "status": "final",
+  "block": 980911
  }
 ]
