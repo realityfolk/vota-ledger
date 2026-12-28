@@ -52,7 +52,7 @@
   "seq": 43,
   "day": "2026-12-27",
   "entry_hash": "69a463b8d7fed69ffc05cb3fd1e2363f0e4847b79984dd122df7fccf345ea396",
-  "status": "pending",
-  "block": null
+  "status": "final",
+  "block": 981830
  }
 ]
